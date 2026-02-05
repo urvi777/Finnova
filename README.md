@@ -1,8 +1,8 @@
-# FinNova
+# 💰 FinNova
 
-> Manage your wealth with FinNova
+> 🏦 Manage your wealth with FinNova
 
-**FinNova** is a personal finance application that helps users track expenses, manage budgets, and explore mutual fund options. Each user has their own secure account—expenses and budget goals are stored per user in MongoDB. The app is built with a React + Vite frontend and an Express backend, designed to be responsive and easy to use on mobile devices.
+**FinNova** is a personal finance application that helps users track 📊 expenses, manage 💵 budgets, and explore 📈 mutual fund options. Each user has their own secure 🔐 account—expenses and budget goals are stored per user in MongoDB. The app is built with a React + Vite frontend and an Express backend, designed to be responsive 📱 and easy to use on mobile devices.
 
 ---
 
@@ -25,10 +25,10 @@
 
 | Layer | Technologies |
 |-------|--------------|
-| **Frontend** | React 19, TypeScript, Vite, Tailwind CSS, Recharts, Lucide React |
-| **Backend** | Node.js, Express 5 |
-| **Database** | MongoDB (Mongoose) |
-| **Auth** | JWT, bcryptjs |
+| **🎨 Frontend** | React 19, TypeScript, Vite, Tailwind CSS, Recharts, Lucide React |
+| **⚙️ Backend** | Node.js, Express 5 |
+| **🍃 Database** | MongoDB (Mongoose) |
+| **🔐 Auth** | JWT, bcryptjs |
 
 ---
 
@@ -36,17 +36,17 @@
 
 ```
 finnova-app/
-├── components/          # Reusable UI components
-├── context/             # App state (auth, theme)
-├── controllers/         # API route handlers
-├── middleware/          # Auth middleware
-├── models/              # Mongoose schemas (User, Expense, BudgetSettings)
-├── routes/              # Express routes
-├── screens/             # Main app screens
-├── utils/               # Helpers (e.g. token generation)
-├── server.js            # Express server entry
-├── App.tsx              # Root React component
-└── vite.config.ts       # Vite configuration
+├── components/          # 🧩 Reusable UI components
+├── context/             # 📍 App state (auth, theme)
+├── controllers/         # 🎮 API route handlers
+├── middleware/          # 🛡️ Auth middleware
+├── models/              # 📋 Mongoose schemas (User, Expense, BudgetSettings)
+├── routes/              # 🛤️ Express routes
+├── screens/             # 📱 Main app screens
+├── utils/               # 🔧 Helpers (e.g. token generation)
+├── server.js            # ⚡ Express server entry
+├── App.tsx              # 🌟 Root React component
+└── vite.config.ts       # ⚙️ Vite configuration
 ```
 
 ---
@@ -55,23 +55,23 @@ finnova-app/
 
 ### Prerequisites
 
-- **Node.js** (v18+)
-- **MongoDB** (local or MongoDB Atlas)
+- ☕ **Node.js** (v18+)
+- 🍃 **MongoDB** (local or MongoDB Atlas)
 
 ### Installation
 
-1. **Clone the repository**
+1. **📥 Clone the repository**
    ```bash
    git clone <repository-url>
    cd finnova-app
    ```
 
-2. **Install dependencies**
+2. **📦 Install dependencies**
    ```bash
    npm install
    ```
 
-3. **Configure environment variables**
+3. **⚙️ Configure environment variables**
    
    Create a `.env` file in the root:
    ```env
@@ -80,7 +80,7 @@ finnova-app/
    GEMINI_API_KEY=your-gemini-api-key  # optional
    ```
 
-4. **Run the app**
+4. **▶️ Run the app**
    ```bash
    npm run dev
    ```
@@ -94,10 +94,10 @@ finnova-app/
 
 | Command | Description |
 |---------|-------------|
-| `npm run dev` | Start frontend and backend concurrently |
-| `npm run backend` | Start backend only |
-| `npm run build` | Build frontend for production |
-| `npm run preview` | Preview production build |
+| `npm run dev` | 🚀 Start frontend and backend concurrently |
+| `npm run backend` | ⚡ Start backend only |
+| `npm run build` | 📦 Build frontend for production |
+| `npm run preview` | 👀 Preview production build |
 
 ---
 
@@ -105,11 +105,11 @@ finnova-app/
 
 | Endpoint | Method | Description |
 |----------|--------|-------------|
-| `/api/auth/signup` | POST | Register new user |
-| `/api/auth/login` | POST | Log in user |
-| `/api/expenses` | GET, POST | List / create expenses |
-| `/api/expenses/:id` | PUT, DELETE | Update / delete expense |
-| `/api/budget` | GET, PUT | Get / update budget settings (e.g. savings goal) |
-| `/api/budget/goal` | DELETE | Clear monthly savings goal |
+| `/api/auth/signup` | POST | 👤 Register new user |
+| `/api/auth/login` | POST | 🔑 Log in user |
+| `/api/expenses` | GET, POST | 💸 List / create expenses |
+| `/api/expenses/:id` | PUT, DELETE | ✏️ Update / delete expense |
+| `/api/budget` | GET, PUT | 📊 Get / update budget settings (e.g. savings goal) |
+| `/api/budget/goal` | DELETE | 🗑️ Clear monthly savings goal |
 
-All expense and budget routes require a valid JWT in the `Authorization: Bearer <token>` header.
+🔒 All expense and budget routes require a valid JWT in the `Authorization: Bearer <token>` header.
